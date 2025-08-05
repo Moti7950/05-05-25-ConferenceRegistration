@@ -21,6 +21,32 @@
             <option value="VIP">VIP</option>
             <option value="Student">Student</option>
         </select>
+        <h2>Workshops</h2>
+        <fieldset>
+        <label>Web Performance: <input type="checkbox" value="Web Performance"></label>
+        <label>Accessibility: <input type="checkbox" value="Accessibility"></label>
+        <label>Testing: <input type="checkbox" value="Testing"></label>
+        </fieldset>
+        <h2>Diet </h2>
+        <fieldset>
+            <label> None: <input type="radio" value="None"></label>
+            <label> Vegan: <input type="radio" value="Vegan"></label>
+            <label> Kosher: <input type="radio" value="Kosher"></label>
+            <label> Halal: <input type="radio" value="Halal"></label>
+            <label> Other: <input id="Other" type="radio" value="Other"></label>
+            <textarea name="Other" id="5"></textarea>
+        </fieldset>
+        <h2>Payment Details</h2>
+        <fieldset>
+            <label>Card number <input type="text" pattern="[\d\s]+"></label>
+            <label>Expiry date: <input type="month"></label>
+            <label>CVV <input type="password" name="CVV" pattern="\d{3}" maxlength="3" required=3></label>
+        </fieldset>
+
+        <h2>Agreements</h2>
+        <fieldset>
+            
+        </fieldset>
     </form>
 </body>
 </html>
